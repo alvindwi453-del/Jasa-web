@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jasa Website Alvin</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.hero p {
+  margin: 15px 0;
+  opacity: 0.8;
+}
+
+.btn {
+  background: #38bdf8;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0ea5e9;
+}
+
+/* SECTION */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 30px;
+}
+
+/* CARD */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  width: 280px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* PRICE */
+.price {
+  font-size: 25px;
+  margin: 10px 0;
+  color: #38bdf8;
+}
+
+/* TESTIMONI */
+.testi {
+  font-style: italic;
+  opacity: 0.8;
+}
+
+/* FORM */
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  background: #38bdf8;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  text-align: center;
+  background: #020617;
+  opacity: 0.7;
+}
+</style>
+
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Jasa Website <span>Profesional</span></h1>
+  <p>Bikin website keren untuk bisnis, personal, dan jualan online</p>
+  <a href="#order" class="btn">Order Sekarang</a>
+</div>
+
+<!-- PAKET -->
+<div class="section">
+  <h2>Paket Harga</h2>
+  <div class="cards">
+
+    <div class="card">
+      <h3>Basic</h3>
+      <p class="price">Rp100K</p>
+      <p>1 Halaman</p>
+      <p>Desain Simple</p>
+      <p>No Revisi</p>
+    </div>
+
+    <div class="card">
+      <h3>Standard</h3>
+      <p class="price">Rp250K</p>
+      <p>3 Halaman</p>
+      <p>Desain Menarik</p>
+      <p>2x Revisi</p>
+    </div>
+
+    <div class="card">
+      <h3>Premium</h3>
+      <p class="price">Rp500K</p>
+      <p>Unlimited Halaman</p>
+      <p>Desain Premium</p>
+      <p>Free Revisi</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- TESTIMONI -->
+<div class="section">
+  <h2>Testimoni Client</h2>
+  <p class="testi">"Website saya jadi lebih profesional, order meningkat!"</p>
+  <p>- Andi, Owner Brand</p>
+</div>
+
+<!-- PORTFOLIO -->
+<div class="section">
+  <h2>Portfolio</h2>
+  <div class="cards">
+    <div class="card">Website Toko Online</div>
+    <div class="card">Website Personal</div>
+    <div class="card">Landing Page Produk</div>
+  </div>
+</div>
+
+<!-- ORDER -->
+<div class="section" id="order">
+  <h2>Order Sekarang</h2>
+  <form onsubmit="kirimWA(event)">
+    <input type="text" id="nama" placeholder="Nama" required>
+    <input type="text" id="layanan" placeholder="Paket (Basic/Standard/Premium)" required>
+    <textarea id="pesan" placeholder="Detail request"></textarea>
+    <button type="submit">Kirim</button>
+  </form>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Alvin Web Developer
+</footer>
+
+<script>
+function kirimWA(e) {
+  e.preventDefault();
+  let nama = document.getElementById("nama").value;
+  let layanan = document.getElementById("layanan").value;
+  let pesan = document.getElementById("pesan").value;
+
+  let url = "https://wa.me/6288293856298?text="
+    + "Halo saya " + jasa.website + "%0A"
+    + "Mau order: " + layanan + "%0A"
+    + "Detail: " + pesan;
+
+  window.open(url, '_blank');
+}
+</script>
+
+</body>
+  </html>
+  
